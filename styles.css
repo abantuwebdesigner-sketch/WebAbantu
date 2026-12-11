@@ -72,3 +72,54 @@
   .character-art{height:270px}
   .contact{background:linear-gradient(135deg,#b47a24,#77501d)}
 }
+
+
+/* ABANTU FUTURE CITY — premium depth and motion layer */
+:root{--neon-cyan:#65e6ff;--neon-violet:#a58aff;--future-ink:#080b13;--future-glass:#111a28}
+body{background:radial-gradient(ellipse at 50% -15%,#26334b 0%,#101522 36%,#080b13 78%);background-attachment:fixed}
+body::before{background-image:linear-gradient(#b5d9ff08 1px,transparent 1px),linear-gradient(90deg,#b5d9ff08 1px,transparent 1px),radial-gradient(ellipse at 70% 25%,#38c7ed0b,transparent 40%);background-size:44px 44px,44px 44px,auto}
+.topline{background:linear-gradient(90deg,#dba93d,#ffe08b,#8adff2);color:#10131b}
+.site-header{background:#080d17d9;border-bottom-color:#7bdfff28;box-shadow:0 12px 35px #0005}
+.brand-mark{color:#f5c65d}.nav .nav-cta{background:linear-gradient(120deg,#f6ca66,#fff0b1);box-shadow:0 0 24px #f6ca6630}
+.hero{min-height:740px;perspective:1400px}
+.hero-grid{opacity:.32;background-image:linear-gradient(#80cfff0c 1px,transparent 1px),linear-gradient(90deg,#80cfff0c 1px,transparent 1px);background-size:48px 48px}
+.hero-world{transform-style:preserve-3d}
+.hero-world::before{border-color:#75dfff35;background:radial-gradient(ellipse at 50% 35%,#2f9fc52a,transparent 55%),linear-gradient(180deg,#18283b99,#080b13 90%),url("assets/kasi-world.svg") center 55%/min(100%,650px) auto no-repeat;box-shadow:inset 0 0 90px #000c,0 35px 90px #000a,0 0 45px #47c9e51c}
+.world-halo{border-color:#5ce5ff70;box-shadow:0 0 60px #44d9ff25,inset 0 0 45px #44d9ff20}
+.world-orbit{border-color:#6adfff60;box-shadow:0 0 20px #54dfff18}
+.orbit-two{border-color:#c5a5ff45}
+.world-sun{background:radial-gradient(circle at 35% 30%,#fff5c9,#e9bd5a 50%,#aa6a39);box-shadow:0 0 0 18px #e8b94f10,0 0 95px #57d9ff35}
+.hero-character{filter:drop-shadow(0 24px 28px #000b) drop-shadow(0 0 14px #6ce8ff22)}
+.hero-copy h1{ text-shadow:0 8px 45px #65dfff18}
+.hero-intro{color:#c2ccdc}
+.world-card,.service-card,.plan,.character-card{transform-style:preserve-3d;backdrop-filter:blur(14px)}
+.world-tile{position:relative;isolation:isolate;overflow:hidden;box-shadow:0 14px 30px #0006,inset 0 1px #ffffff24;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.world-tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(125deg,#ffffff20,transparent 42%,#0004);opacity:.5;pointer-events:none}
+.world-tile:hover{transform:perspective(800px) translateY(-9px) rotateX(5deg) rotateY(-3deg);box-shadow:0 28px 48px #0009,0 0 26px #7edfff20}
+.service-card{border-color:#8bdfff24;background:linear-gradient(145deg,#182337dd,#0d1421ee);box-shadow:0 18px 40px #0005,inset 0 1px #ffffff12;transition:transform .35s,border-color .35s,box-shadow .35s}
+.service-card:hover{transform:translateY(-8px) rotateX(2deg);border-color:#6fe5ff88;box-shadow:0 26px 50px #0008,0 0 28px #62dfff20}
+.characters{background:radial-gradient(ellipse at 50% 0%,#193b52 0%,#0a101b 55%,#080b13 100%);border-block:1px solid #6bdfff22}
+.character-card{border:1px solid #72dfff35;box-shadow:0 25px 65px #0009,0 0 35px #5fdfff0c;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.character-card:hover{box-shadow:0 32px 70px #000b,0 0 32px #5fdfff25}
+.character-art{background:radial-gradient(ellipse at 50% 35%,#56dfff26,transparent 58%),linear-gradient(150deg,#1a2d43,#0b111d)}
+.character-art::after{content:"";position:absolute;inset:12px;border:1px solid #75dfff22;border-radius:8px;pointer-events:none}
+.character-art img{filter:drop-shadow(0 18px 18px #000a)}
+.character-stamp{background:#09131fdd;border:1px solid #7de7ff55;color:#9beeff}
+.why-visual{filter:drop-shadow(0 22px 35px #0009)}
+.pricing{box-shadow:0 30px 80px #0007,0 0 0 1px #ffffff22}
+.plan{box-shadow:0 18px 40px #0007;transition:transform .35s,box-shadow .35s}
+.plan:hover{transform:translateY(-7px);box-shadow:0 28px 55px #0009}
+.plan-featured{box-shadow:0 0 0 1px #f2cc73,0 20px 55px #e8b94f18}
+.contact{background:radial-gradient(ellipse at 80% 20%,#54dfff35,transparent 38%),linear-gradient(130deg,#172c48,#142035 52%,#563b25);border-top:1px solid #76dfff35}
+.footer{background:#070a11;border-top:1px solid #6bdfff25}
+.whatsapp-float{box-shadow:0 0 0 7px #58e4a022,0 12px 35px #0008}
+@keyframes cityPulse{0%,100%{opacity:.55;filter:brightness(.9)}50%{opacity:1;filter:brightness(1.35)}}
+@keyframes characterHover{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@media(prefers-reduced-motion:no-preference){
+ .world-card,.world-tile,.service-card{will-change:transform}
+ .character-art img{animation:characterHover 5.5s ease-in-out infinite}
+ .character-card:nth-child(2) .character-art img{animation-delay:-2.3s}
+ .world-sticker{animation:cityPulse 4s ease-in-out infinite}
+}
+@media(max-width:900px){.hero{min-height:610px}}
+@media(prefers-reduced-motion:reduce){.character-art img{animation:none!important}.world-tile,.service-card,.plan{transition:none!important}}
